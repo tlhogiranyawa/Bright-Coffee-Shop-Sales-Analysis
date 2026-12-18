@@ -35,14 +35,6 @@ Microsoft Power BI
 Lovable
 Canva
 
-Data Studio Dashboard
-
-Click here to view the interactive Bright Coffee Shop Sales Dashboard 
-https://datastudio.google.com/reporting/1d854fe0-65b8-4345-b54c-98e393068968 
-
-Google Sheets Analysis
-Click here to view the google sheets workbook
-https://docs.google.com/spreadsheets/d/1juGKvAB8EGzKVz8kXOIwPLcFu3wZIdKIPDRLO_SEljU/edit?usp=sharing
 
 Key Findings
 
@@ -58,10 +50,22 @@ Project Status
 
 Work in progress – additional analysis and visualisations will be added as the remaining case study exercises are completed.
 
+Data Studio Dashboard
+
+Click here to view the interactive Bright Coffee Shop Sales Dashboard 
+https://datastudio.google.com/reporting/1d854fe0-65b8-4345-b54c-98e393068968 
+
+Google Sheets Analysis
+Click here to view the google sheets workbook
+https://docs.google.com/spreadsheets/d/1juGKvAB8EGzKVz8kXOIwPLcFu3wZIdKIPDRLO_SEljU/edit?usp=sharing
 
 Live Project & Executive Presentation
 
 - Interactive Sales Analysis Dashboard:
   https://bright-bean-sales-insights.lovable.app
+  
 - Canva Presentation:
 https://canva.link/7bi9qivj5fi3zsj
+
+- Databricks SQL Dashboard:
+https://dbc-77a6808f-b62c.cloud.databricks.com/dashboardsv3/01f1f94926901d3c8d1ca8628921e796/published?o=7474648662480315
